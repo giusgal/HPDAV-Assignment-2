@@ -1,0 +1,56 @@
+.data-path {
+    transition: opacity 0.3s, stroke-width 0.3s;
+}
+
+.data-path:hover {
+    opacity: 1 !important;
+    stroke-width: 2px !important;
+}
+
+.axis text {
+    font-size: 12px;
+}
+
+.axis-label {
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.axis line,
+.axis path {
+    stroke: #aaa;
+}
+
+/* Brush styling - subtle and elegant */
+.brush-background {
+    pointer-events: none;
+}
+
+.axis-brush {
+    opacity: 1;
+    pointer-events: all;
+}
+
+.axis-brush .selection {
+    fill: #4299e1;
+    fill-opacity: 0.2;
+    stroke: #3182ce;
+    stroke-width: 2;
+    stroke-opacity: 0.5;
+    pointer-events: all;
+    cursor: move;
+}
+
+.axis-brush .handle {
+    fill: #3182ce;
+    fill-opacity: 0.6;
+    stroke: #2c5282;
+    stroke-width: 1.5;
+    cursor: ns-resize;
+}
+
+.axis-brush .overlay {
+    cursor: ns-resize;
+    pointer-events: all !important;
+    fill: transparent;
+}
